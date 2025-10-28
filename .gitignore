@@ -1,0 +1,54 @@
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Environment variables (if we add any)
+.env
+.env.local
+
+# Node modules (if we add any tooling later)
+node_modules/
+
+# Python (if we add any scripts)
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+ENV/
+
+# Sensitive information
+secrets/
+credentials/
+*.key
+*.pem
+
+# Build outputs (if we add any)
+dist/
+build/
+*.exe
+*.dll
+
+# Documentation builds
+_site/
+.sass-cache/
+
+# IDE-specific
+*.sublime-project
+*.sublime-workspace

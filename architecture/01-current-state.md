@@ -71,7 +71,7 @@ Current architecture consists of isolated domain skills and query builders with 
 ### Knowledge Bases
 
 #### QuickBooks Knowledge Base
-**Location:** `C:\Users\AlejandroCalderon\quickbooks-general\`
+**Location:** `C:\Users\AlejandroCalderon\business-intelligence-workspace\knowledge\quickbooks-knowledge\`
 
 - **CLAUDE.md** - Critical operational rules
 - **documentation/FINANCIAL_METRICS_LIBRARY.md** - Metric definitions
